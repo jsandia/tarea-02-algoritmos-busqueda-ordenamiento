@@ -1,0 +1,21 @@
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Carpeta de salida generada (Excel y CSV se entregan por TEC Digital, no por GitHub)
+resultados/
+
+# Documentos de la tarea (PDFs del curso, no se redistribuyen)
+documentos/
+
+# Sistema operativo
+.DS_Store
+
+# Editores e IDE
+.vscode/
+.idea/
+*.swp
+
+# Claude Code
+.claude/
